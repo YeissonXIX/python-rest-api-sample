@@ -9,3 +9,10 @@ class CommentEntity(BaseModel):
     movie_id: str
     text: str
     date: datetime
+
+
+class NewCommentEntity(BaseModel):
+    name: str
+    email: str
+    movie_id: str
+    text: str
